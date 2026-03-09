@@ -1,0 +1,18 @@
+
+{
+    "cachorro":{
+        "nome":"rex",
+        "idade": 5 ,
+        "raca": "Labrador",
+        "vacinado":true,
+        "peso":25,
+        "brinquuedos":["bola", "osso", "frisbee"],
+        "dono":{
+            "Nome":"João",
+            "telefone": "11 97456784"
+        }
+    }
+}
+
+
+
